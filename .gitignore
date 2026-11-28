@@ -1,0 +1,37 @@
+# Rust build artifacts
+/target/
+
+# Local release packages
+/dist/
+
+# Construction history
+/backups/
+*.bak
+*.bak.*
+*.backup
+*.old
+*.orig
+*.partial
+
+# Local environment
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.zip
+
+# Cargo registry metadata
+**/.cargo-ok

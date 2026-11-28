@@ -1,0 +1,27 @@
+[package]
+name = "omnivectors"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cpal = "=0.18.2"
+rustfft = "6"
+egui = { version = "=0.37.0", features = ["default_fonts"] }
+egui-wgpu = "=0.37.0"
+egui-winit = "=0.37.0"
+wgpu = "=30.0.2"
+winit = "0.30"
+pollster = "=1.0.3"
+bytemuck = { version = "1", features = ["derive"] }
+image = { version = "0.25", default-features = false, features = ["png", "ico"] }
+
+[profile.release]
+opt-level = 3
+
+[build-dependencies]
+winres = "0.1"
+
+
+
+[patch.crates-io]
+egui = { path = "vendor/egui" }
