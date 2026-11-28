@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.1.0-blue">
+  <img src="https://img.shields.io/badge/Version-0.1.1-blue">
   <img src="https://img.shields.io/badge/Platform-Windows%20x64-purple">
   <img src="https://img.shields.io/badge/License-MIT-green">
   <img src="https://img.shields.io/badge/Engine-Rust%20%2B%20wgpu-orange">
@@ -158,3 +158,20 @@ Third-party components retain their respective licenses.
 <p align="center">
   <i>A little universe of everything.</i>
 </p>
+
+## Optional Start Menu Integration
+
+Beginning with portable package v0.1.1, Omnivectors includes
+`Create Start Menu Shortcut.bat`.
+
+1. Extract the portable archive.
+2. Move the folder to its permanent location.
+3. Run the batch file and confirm shortcut creation.
+4. Search for Omnivectors in the Windows Start Menu.
+
+No administrator privileges or installer are required.
+If the application folder moves, run the batch file again.
+
+Version 0.1.1 is a packaging-only update.
+The underlying application executable remains unchanged
+from v0.1.0.
